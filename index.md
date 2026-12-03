@@ -6,8 +6,8 @@ permalink: /
 
 <div class="profile">
   <div class="photo-col">
-    <!-- Profile photo: images/profile.jpg (delete the line below to remove it) -->
-    <img src="{{ '/images/profile.jpg' | relative_url }}" alt="Camilla Bianchi">
+    <!-- Profile photo: images/profile.png (delete the line below to remove it) -->
+    <img src="{{ '/images/profile.png' | relative_url }}" alt="Camilla Bianchi">
     <p class="icons">
       <a href="https://www.linkedin.com/in/camilla-bianchi-974167131/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
       <a href="https://github.com/camillabianchi" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
