@@ -20,12 +20,12 @@ permalink: /research/
 
 <div class="paper">
   <div class="title">Where Did Wage Growth Go? Firms, Surplus, and its Division over Fifty Years</div>
-  <div class="meta">with <a href="https://sites.google.com/view/mariadepaola">M. De Paola</a> and <a href="https://sites.google.com/view/fabianoschivardi/home">F. Schivardi</a> · VisitINPS program</div>
+  <div class="meta">with <a href="https://sites.google.com/view/mariadepaola">M. De Paola</a> and <a href="https://sites.google.com/view/fabianoschivardi/home">F. Schivardi</a> </div>
 </div>
 
 <div class="paper">
   <div class="title">Wages under Firm-Level Bargaining</div>
-  <div class="meta">with G. Labartino, C. Lucifora and F. Mazzolari · VisitINPS program</div>
+  <div class="meta">with G. Labartino, C. Lucifora and F. Mazzolari </div>
 </div>
 
 ## Policy Writing
