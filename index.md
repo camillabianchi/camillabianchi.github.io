@@ -25,6 +25,10 @@ permalink: /
       labor economics, family economics and
       public economics.
     </p>
+    <p style="margin-bottom: 2.5rem;">
+      <strong style="color: #800020;">NEW!</strong>
+      I have been awarded a VisitInps Fellowship to study Fertility and Gender Gaps in Dual Labor Markets.
+    </p>
     <!--
     <p>
       My current work studies how overlapping childcare and eldercare responsibilities
