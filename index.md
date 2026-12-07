@@ -18,12 +18,8 @@ permalink: /
     <p>Welcome to my website!</p>
     <p>
       I am a PhD candidate in Economics at
-      <a href="https://www.luiss.edu/">LUISS Guido Carli University</a> in Rome.
-    </p>
-    <p>
-      My research interests are in applied microeconomics, mainly in
-      labor economics, family economics and
-      public economics.
+      <a href="https://www.luiss.edu/">LUISS Guido Carli University</a> in Rome. My research interests are in applied microeconomics, mainly in
+      labor economics, family economics and public economics.
     </p>
     <p style="margin-bottom: 2.5rem;">
       <strong style="color: #800020;">NEW!</strong>
@@ -42,10 +38,7 @@ permalink: /
       the European Stability Mechanism.
     </p>
     <p>
-      Here is a link to my <a href="{{ '/files/cv_CamillaBianchi.pdf' | relative_url }}">CV</a>.
-    </p>
-    <p>
-      Email: cbianchi[at]luiss[dot]it
+      You can find my <a href="{{ '/files/cv_CamillaBianchi.pdf' | relative_url }}">CV</a> here and email me at cbianchi[at]luiss[dot]it.
     </p>
   </div>
 </div>
