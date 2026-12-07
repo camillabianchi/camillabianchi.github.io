@@ -69,9 +69,12 @@ h2 {
   align-items: flex-start;
 }
 .profile img {
-  width: 200px;
-  border-radius: 6px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
   flex-shrink: 0;
+  object-position: top;
 }
 .profile .contact {
   font-family: Helvetica, Arial, sans-serif;
@@ -114,7 +117,7 @@ footer {
 
 @media (max-width: 600px) {
   .profile { flex-direction: column; }
-  .profile img { width: 160px; }
+  .profile img { width: 140px; height: 140px; }
 }
 
 /* Name and section titles in dark navy */
