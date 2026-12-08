@@ -8,11 +8,12 @@ permalink: /
   <div class="photo-col">
     <!-- Profile photo: images/profile.png (delete the line below to remove it) -->
     <img src="{{ '/images/profile.png' | relative_url }}" alt="Camilla Bianchi">
+    <p class="email">cbianchi[at]luiss[dot]it</p>
     <p class="icons">
       <a href="https://www.linkedin.com/in/camilla-bianchi-974167131/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-     <!--
+      <!--
       <a href="https://github.com/camillabianchi" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-    -->
+      -->
     </p>
   </div>
   <div>
@@ -40,7 +41,7 @@ permalink: /
       the European Stability Mechanism.
     </p>
     <p>
-      You can find my <a href="{{ '/files/cv_CamillaBianchi.pdf' | relative_url }}">CV</a> here and email me at cbianchi[at]luiss[dot]it.
+      You can find my <a href="{{ '/files/cv_CamillaBianchi.pdf' | relative_url }}">CV</a> here.
     </p>
   </div>
 </div>
