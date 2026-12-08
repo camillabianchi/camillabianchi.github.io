@@ -8,7 +8,7 @@ permalink: /
   <div class="photo-col">
     <!-- Profile photo: images/profile.png (delete the line below to remove it) -->
     <img src="{{ '/images/profile.png' | relative_url }}" alt="Camilla Bianchi">
-    <p class="email">cbianchi[at]luiss[dot]it</p>
+    <p class="email">cbianchi@luiss.it</p>
     <p class="icons">
       <a href="https://www.linkedin.com/in/camilla-bianchi-974167131/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
       <!--
